@@ -52,7 +52,7 @@ import Auth from "./pages/Auth";
 import ResetPassword from "./pages/ResetPassword";
 import NotFound from "./pages/NotFound";
 import About from "./pages/about";
-import Innovations from "./pages/Innovations"; // <-- Import the Innovations page
+import Innovations from "./pages/innovations"; // <-- Import the Innovations page
 
 const queryClient = new QueryClient();
 
@@ -68,7 +68,7 @@ const App = () => (
             <Route path="/" element={<Home />} />
             <Route path="/calendar" element={<CalendarPage />} />
             <Route path="/about" element={<About />} />
-            <Route path="/innovations" element={<Innovations />} /> {/* <-- Added Innovations route */}
+            <Route path="/innovations" element={<Innovations />} />
             <Route path="/auth" element={<Auth />} />
             <Route path="/reset-password" element={<ResetPassword />} />
             <Route path="*" element={<NotFound />} />
