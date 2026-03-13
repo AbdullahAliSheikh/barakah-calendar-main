@@ -1,0 +1,4 @@
+project_id = "fiqhkkmttvvhbithasys"
+
+[functions.send-holy-day-notification]
+verify_jwt = false

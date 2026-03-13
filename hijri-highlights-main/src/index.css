@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 30% 8%;
+    --foreground: 40 30% 90%;
+
+    --card: 220 25% 12%;
+    --card-foreground: 40 30% 90%;
+
+    --popover: 220 25% 12%;
+    --popover-foreground: 40 30% 90%;
+
+    --primary: 160 40% 40%;
+    --primary-foreground: 40 30% 95%;
+
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 40 30% 85%;
+
+    --muted: 220 20% 15%;
+    --muted-foreground: 220 15% 55%;
+
+    --accent: 42 80% 55%;
+    --accent-foreground: 220 30% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 20% 18%;
+    --input: 220 20% 18%;
+    --ring: 160 40% 40%;
+
+    --radius: 0.75rem;
+
+    --holy: 42 85% 58%;
+    --holy-foreground: 30 50% 10%;
+    --holy-glow: 42 90% 50%;
+
+    --sidebar-background: 220 25% 10%;
+    --sidebar-foreground: 40 30% 90%;
+    --sidebar-primary: 160 40% 40%;
+    --sidebar-primary-foreground: 40 30% 95%;
+    --sidebar-accent: 220 20% 15%;
+    --sidebar-accent-foreground: 40 30% 90%;
+    --sidebar-border: 220 20% 18%;
+    --sidebar-ring: 160 40% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+/* Geometric pattern overlay */
+.geometric-pattern {
+  background-image: 
+    radial-gradient(circle at 25% 25%, hsl(160 40% 40% / 0.03) 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, hsl(42 80% 55% / 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.holy-glow {
+  box-shadow: 0 0 20px hsl(42 90% 50% / 0.25), inset 0 0 20px hsl(42 90% 50% / 0.05);
+}
+
+.month-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.month-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px hsl(160 40% 40% / 0.15);
+}
