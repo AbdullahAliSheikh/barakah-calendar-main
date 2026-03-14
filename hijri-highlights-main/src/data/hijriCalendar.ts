@@ -278,6 +278,7 @@
 //   },
 // ];
 
+// 
 export const hijriMonths: HijriMonth[] = [
   {
     id: 1,
@@ -400,16 +401,6 @@ export const hijriMonths: HijriMonth[] = [
         references: [
           { source: "quran", text: "The month of Ramadan [is that] in which was revealed the Quran, a guidance for the people and clear proofs of guidance and criterion. So whoever sights [the new moon of] the month, let him fast it.", citation: "Surah Al-Baqarah 2:185" },
           { source: "hadith", text: "When the month of Ramadan starts, the gates of heaven are opened and the gates of Hell are closed and the devils are chained.", citation: "Sahih al-Bukhari 1899" },
-        ],
-      },
-      {
-        day: 17,
-        title: "Battle of Badr",
-        titleUrdu: "غزوہ بدر",
-        description: "Anniversary of the first major battle in Islam",
-        type: "major",
-        references: [
-          { source: "quran", text: "And already had Allah given you victory at [the battle of] Badr while you were few in number. Then fear Allah; perhaps you will be grateful.", citation: "Surah Aal-e-Imran 3:123" },
         ],
       },
       // 20–29 Possible Laylat-ul-Qadr (including 27th)
